@@ -1,0 +1,1251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: MagnetLight;
+  src: url(/MagnetTrial-ExtraLight-BF65f3b2c458ace.otf);
+}
+
+@font-face {
+  font-family: MagnetRegular;
+  src: url(/MagnetTrial-Regular-BF65f3b2c4d8cea.otf);
+}
+
+@font-face {
+  font-family: MagnetBold;
+  src: url(/Magnetik-ThinItalic.otf);
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #d6cfc4;
+}
+.upper {
+  height: 10vh;
+  width: 100%;
+  padding: 0px 98px;
+  display: flex;
+  border-bottom: 0.2px solid #717767;
+  z-index: 1;
+}
+.upper:hover {
+  background-color: white;
+}
+.top {
+  height: 10vh;
+  width: 15%;
+  display: flex;
+}
+.nav-links {
+  height: 100%;
+  width: 59%;
+  display: flex;
+  align-items: center;
+  padding: 0px 40px;
+  gap: 20px;
+  margin-left: 18px;
+}
+.nav-links p {
+  font-size: 16px;
+  color: #000;
+}
+.button-container {
+  height: 100%;
+  width: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 5px;
+}
+.credit-text {
+  display: flex;
+  gap: 5px;
+  margin-right: 15px;
+}
+.credit-text p {
+  font-size: 16px;
+  color: #717767;
+}
+.credit-svg {
+  border: 1px solid transparent;
+}
+.cart-svg,
+.profile-svg {
+  border: 1px solid #403f3d;
+  border-radius: 4px;
+  padding: 2px;
+  font-size: 30px;
+}
+main {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.hero {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+}
+.hero img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.overlay {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  padding-top: 27px;
+  padding-left: 100px;
+}
+.overlay h1 {
+  font-size: 65px;
+  font-weight: 100;
+  margin-bottom: 75px;
+  line-height: 1.5;
+  font-family: MagnetLight;
+}
+.card-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+.card {
+  height: 260px;
+  width: 280px;
+  background-color: rgba(255, 255, 255, 0.389);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  transition: all ease 0.3s;
+  position: relative;
+}
+.text-container p {
+  font-size: 28px;
+  transition: all ease 0.3s;
+}
+.text-container {
+  height: 4vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: MagnetLight;
+}
+.card:hover {
+  background-color: #fffdf5;
+}
+.card:hover p {
+  margin-top: 100%;
+}
+.pragaraph-container {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  font-size: 20px;
+  width: 100%;
+  gap: 2px;
+  bottom: 40%;
+  z-index: 9999;
+}
+.pragaraph-container .para {
+  width: 100%;
+  height: 2vh;
+  position: relative;
+}
+.pragaraph-container .para h4 {
+  font-size: 12px;
+  position: absolute;
+  width: 100%;
+  height: 2vh;
+  left: 10px;
+  font-family: MagnetLight;
+  line-height: 1.3;
+  transition: all ease 0.3s;
+  opacity: 0;
+}
+.card:hover .pragaraph-container .para h4 {
+  top: 0;
+  opacity: 1;
+}
+.arrow {
+  font-size: 14px;
+  bottom: 20px;
+  display: none;
+  position: absolute;
+  left: 0px;
+}
+.card:hover .arrow {
+  display: flex;
+  position: absolute;
+}
+.card .pragaraph-container::after {
+  content: "";
+  height: 1.5px;
+  width: 0%;
+  background-color: rgba(0, 0, 0, 0.646);
+  position: absolute;
+  bottom: -64px;
+  transition: all ease 0.3s;
+}
+.card .pragaraph-container:hover:after {
+  width: 100%;
+}
+.mark {
+  position: relative;
+  display: none;
+  bottom: 20px;
+  right: 15px;
+}
+.card:hover .mark {
+  display: block;
+  position: absolute;
+}
+.second {
+  width: 100%;
+  height: 90%;
+  background-color: #dfdac6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(https://yucca.co.za/wp-content/uploads/2025/05/1c9fd89a470793175cfc7f14a7a6e6dc.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  background-position-y: 30%;
+  background-size: 770px 770px;
+}
+.line1 {
+  font-size: 50px;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+  white-space: nowrap;
+  padding-top: 20px;
+  width: 100%;
+  font-family: MagnetLighter;
+  animation: lineTransition 7s linear infinite;
+}
+@keyframes lineTransition {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.line2 {
+  font-size: 50px;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 100px;
+  white-space: nowrap;
+  padding-top: 20px;
+  width: 100%;
+  font-family: MagnetLighter;
+  animation: scroll 7s linear infinite;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.second-down {
+  height: 40%;
+  width: 100%;
+  background-color: #dfdac6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.second-down p {
+  font-size: 30px;
+  font-family: MagnetLighter;
+}
+.second-down button {
+  border-radius: 10px;
+  padding: 7px;
+  background-color: black;
+  border: none;
+  color: white;
+  margin-top: 20px;
+}
+.fourth-page {
+  width: 100%;
+  height: 120vh;
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-for-food-service-takeout-catering-deli-smoothies-coffee-desserts.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: all 0.5s ease;
+}
+
+.fourth-page:has(.box01:hover) {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-for-food-service-takeout-catering-deli-smoothies-coffee-desserts.jpg");
+}
+.box01 {
+  width: 300px;
+  height: 300px;
+  background-color: rgba(231, 213, 192, 0.2);
+  backdrop-filter: blur(20px);
+  margin-top: 290px;
+  margin-left: -40px;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+.box01:hover {
+  transform: scale(1.17);
+  z-index: 10;
+}
+.div01 h1 {
+  color: white;
+  transition: 1s ease;
+}
+.hdiv {
+  font-family: MagnetRegular;
+}
+.inside {
+  position: absolute;
+  background-color: white;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: 0.5s ease;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  top: 0px;
+  justify-content: space-between;
+}
+.box01:hover .inside {
+  opacity: 1;
+}
+.Udiv {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.pdiv {
+  overflow: hidden;
+  font-size: 11px;
+  height: 17px;
+  font-weight: 500;
+  font-family: "MagnetLight";
+}
+.pdiv p {
+  position: relative;
+  bottom: -25px;
+  transition: 0.5s ease;
+  font-size: small;
+  margin-top: 12px;
+}
+.box01:hover .pdiv p {
+  bottom: 15px;
+}
+.ldiv {
+  width: 0px;
+  border: 1px solid black;
+  transition: 1s ease;
+}
+.box01:hover .ldiv {
+  width: 100%;
+}
+.Ldiv {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.bdiv {
+  display: flex;
+  justify-content: space-between;
+}
+.ltdiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  top: 1px;
+}
+.boxes {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-top: -35px;
+  padding-left: 270px;
+  padding-top: 1px;
+}
+.box02 {
+  width: 300px;
+  height: 300px;
+  background-color: rgba(231, 213, 192, 0.2);
+  backdrop-filter: blur(20px);
+  margin-top: 290px;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+  left: 10px;
+}
+.box02:hover {
+  transform: scale(1.17);
+  z-index: 10;
+}
+.div02 h1 {
+  color: white;
+  transition: 1s ease;
+}
+.box02:hover .inside {
+  opacity: 1;
+}
+.box02:hover .ldiv {
+  width: 100%;
+}
+.box02:hover .pdiv p {
+  bottom: 15px;
+}
+.fourth-page {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-for-food-service-takeout-catering-deli-smoothies-coffee-desserts.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.4s ease;
+}
+
+.fourth-page:has(.box02:hover) {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-meat-poultry-seafood-mince-steak-chicken-and-more.jpg");
+}
+.box03 {
+  width: 300px;
+  height: 300px;
+  background-color: rgba(231, 213, 192, 0.2);
+  backdrop-filter: blur(20px);
+  margin-top: 290px;
+  margin-left: 10px;
+  border-radius: 10px;
+  transition: all 0.5s ease;
+  position: relative;
+  overflow: hidden;
+  left: 10px;
+}
+.box03:hover {
+  transform: scale(1.17);
+  z-index: 10;
+}
+.div03 h1 {
+  color: white;
+  transition: 1s ease;
+}
+.box03:hover .inside {
+  opacity: 1;
+}
+.box03 :hover .ldiv {
+  width: 100%;
+}
+.box03 :hover .pdiv p {
+  bottom: 15px;
+}
+.fourth-page {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-for-food-service-takeout-catering-deli-smoothies-coffee-desserts.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.4s ease;
+}
+.fourth-page:has(.box03:hover) {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/11/yucca-packaging-agriculture-strawberry-blueberry-gooseberry-grapes-kiwi-avo.jpg");
+}
+.fifth-page {
+  width: 100%;
+  height: 100%;
+  background-color: #fffdf5;
+}
+.five1 {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 60px;
+}
+.five1 h4 {
+  font-family: MagnetLighter;
+  margin-left: 87px;
+  margin-top: 40px;
+  font-size: 40px;
+  font-weight: 100;
+}
+.btn01 {
+  position: relative;
+  width: 80px;
+  height: 30px;
+  top: 96px;
+  right: 447px;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid rgb(0, 0, 0);
+}
+.button01 {
+  position: relative;
+  height: 100%;
+  background-color: black;
+  transition: 1s ease;
+}
+.button01:hover {
+  cursor: pointer;
+  background-color: rgb(80, 78, 78, 1.2);
+}
+.btn11,
+.btn12 {
+  position: absolute;
+  left: 25px;
+  top: 10px;
+  transition: transform 0.5s ease;
+}
+.btn11 {
+  top: 5px;
+  color: white;
+  font-size: smaller;
+  left: 12px;
+  font-weight: 350;
+}
+.btn12 {
+  top: 46px;
+  color: white;
+  font-size: smaller;
+  left: 12px;
+  font-weight: 350;
+}
+.btn01:hover .btn11 {
+  transform: translateY(-40px);
+}
+.btn01:hover .btn12 {
+  transform: translateY(-40px);
+}
+.five1 p {
+  margin-left: 170px;
+  margin-top: 40px;
+  line-height: 1.2;
+  font-size: 18px;
+  font-family: MagnetLighter;
+}
+.five2 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 90px;
+  margin-bottom: 90px;
+}
+.five2 h6 {
+  font-family: MagnetLighter;
+  font-size: 32px;
+  font-weight: 100;
+  margin-top: -15px;
+  margin-left: 15px;
+}
+.five2 p {
+  margin-left: 400px;
+  line-height: 1.2;
+  font-size: 18px;
+  margin-top: -10px;
+}
+.sixth-page {
+  width: 100%;
+  height: 70%;
+  background-color: #fffdf5;
+}
+.up6 h5 {
+  margin-left: 63px;
+  font-size: 35px;
+  position: relative;
+  top: 40px;
+  font-weight: 100;
+  font-family: MagnetLighter;
+}
+.bttn01 {
+  position: relative;
+  width: 90px;
+  height: 30px;
+  top: 0px;
+  left: 1100px;
+  border-radius: 5px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+}
+.buttton01 {
+  position: relative;
+  height: 100%;
+  transition: 1s ease;
+}
+.buttton01:hover {
+  cursor: pointer;
+  background-color: rgb(80, 78, 78, 1.2);
+}
+.bttn11,
+.bttn12 {
+  position: absolute;
+  left: 25px;
+  top: 10px;
+  transition: transform 0.5s ease;
+}
+.bttn11 {
+  top: 5px;
+  color: black;
+  font-size: smaller;
+  left: 15px;
+  font-weight: 350;
+}
+.bttn12 {
+  top: 46px;
+  color: white;
+  font-size: smaller;
+  left: 15px;
+  font-weight: 350;
+}
+.bttn01:hover .bttn11 {
+  transform: translateY(-40px);
+}
+.bttn01:hover .bttn12 {
+  transform: translateY(-40px);
+}
+.boxes6 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-left: 10px;
+  margin-top: 20px;
+  align-items: center;
+  justify-content: center;
+}
+.boxes61,
+.boxes62,
+.boxes63,
+.boxes64 {
+  width: 270px;
+  margin-right: 10px;
+  height: 270px;
+  background-color: #f7f3ea;
+  border-radius: 10px;
+}
+.boxes61 {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/08/KG-SW-B-250-600x600.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.boxes611 {
+  height: 20px;
+  width: 43px;
+  background-color: #616958;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 239px;
+  margin-top: 32px;
+  rotate: 90deg;
+  color: white;
+  font-family: MagnetLighter;
+}
+.boxes62 {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/KG-CH-2-600x600.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.boxes63 {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/YP-JU9-600x600.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.boxes64 {
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/08/YP-JYF90-600x600.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.boxes61b {
+  margin-top: 187px;
+  margin-left: 6px;
+}
+.box7 {
+  display: flex;
+  flex-direction: row;
+}
+.box71 p {
+  margin-left: 65px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-family: "MagnetLight";
+}
+.box72 p {
+  margin-left: 75px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-family: "MagnetLight";
+}
+.box73 p {
+  margin-left: 155px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-family: "MagnetLight";
+}
+.box74 p {
+  margin-left: 161px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-family: "MagnetLight";
+}
+.seventh-page {
+  width: 100%;
+  height: 70%;
+  background-color: #12271d;
+  overflow: hidden;
+}
+.seven1 {
+  height: 60%;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.seven1 h5 {
+  color: white;
+  margin-right: 655px;
+  margin-top: -215px;
+  font-size: 15px;
+  font-family: "MagnetLight";
+  font-weight: 600;
+}
+.seven1 h1 {
+  color: white;
+  margin-left: -800px;
+  font-size: 40px;
+  font-weight: 900;
+  font-family: MagnetLight;
+  line-height: 1.3;
+}
+.imgb {
+  overflow: hidden;
+  margin-top: -490px;
+  margin-left: 800px;
+}
+.bottom1 {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -140px;
+}
+.overlay-banner {
+  height: 60%;
+  width: 100%;
+  background-color: transparent;
+  border-top: 2px solid white;
+  border-bottom: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  overflow: hidden;
+}
+.ov-text {
+  flex-shrink: 0;
+  font-size: 20px;
+  animation: lineTransition 3s infinite linear;
+}
+@keyframes lineTransition {
+  100% {
+    transform: translateX(-50%);
+  }
+  0% {
+    transform: translateX(0);
+  }
+}
+.ov-text h1 {
+  color: white;
+  font-family: MagnetRegular;
+}
+.eight {
+  width: 100%;
+  height: 100%;
+  background-color: #fffdf5;
+  display: flex;
+  flex-direction: row;
+}
+.eight1 {
+  width: 50%;
+  height: 100%;
+}
+.eight12 {
+  margin-bottom: 10px;
+}
+.eight12 h2 {
+  margin-left: 80px;
+  margin-top: 33px;
+  font-size: 29px;
+  font-weight: bolder;
+  font-family: "MagnetLight";
+}
+
+.dot1 {
+  height: 10px;
+  width: 10px;
+  background-color: black;
+  border-radius: 40%;
+  margin-left: 85px;
+  margin-top: 100px;
+}
+.eight12 h6 {
+  font-family: "MagnetLight";
+  margin-left: 120px;
+  margin-top: -23px;
+  font-size: 36px;
+}
+.eight13 {
+  margin-top: 34px;
+  margin-bottom: 24px;
+}
+.dot2 {
+  height: 10px;
+  width: 10px;
+  background-color: black;
+  border-radius: 40%;
+  margin-left: 85px;
+}
+.eight13 h6 {
+  font-family: "MagnetLight";
+  margin-left: 120px;
+  margin-top: -23px;
+  font-size: 30px;
+}
+.eight2 {
+  width: 50%;
+  height: 100%;
+}
+.eight2 p {
+  margin-top: 35px;
+}
+.dot3 {
+  height: 10px;
+  width: 10px;
+  background-color: black;
+  border-radius: 40%;
+  margin-top: 95px;
+  margin-left: 10px;
+}
+.eight21 {
+  margin-bottom: 10px;
+}
+.eight21 h6 {
+  font-family: "MagnetLight";
+  margin-top: -23px;
+  font-size: 36px;
+  margin-left: 35px;
+}
+.eight23 {
+  margin-top: 34px;
+  margin-bottom: 24px;
+}
+.dot4 {
+  height: 10px;
+  width: 10px;
+  background-color: black;
+  border-radius: 40%;
+  margin-top: 0px;
+  margin-left: 10px;
+}
+.eight23 h6 {
+  font-family: "MagnetLight";
+  margin-left: 35px;
+  margin-top: -23px;
+  font-size: 30px;
+}
+.ninth-page {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  flex-direction: row;
+  background-color: #f7f4e9;
+}
+.nine1 {
+  width: 45%;
+  height: 100%;
+}
+.nine1 h6 {
+  margin-top: 80px;
+  margin-left: 50px;
+  font-size: 33px;
+  font-family: "MagnetLight";
+}
+.btnn01 {
+  position: relative;
+  width: 90px;
+  height: 30px;
+  top: 20px;
+  left: 55px;
+  border-radius: 5px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+}
+.buttonn01 {
+  position: relative;
+  height: 100%;
+  background-color: black;
+  transition: 1s ease;
+}
+.buttonn01:hover {
+  cursor: pointer;
+  background-color: rgb(80, 78, 78, 1.2);
+}
+.btnn11,
+.btnn12 {
+  position: absolute;
+  left: 25px;
+  top: 10px;
+  transition: transform 0.5s ease;
+}
+.btnn11 {
+  top: 5px;
+  color: white;
+  font-size: smaller;
+  left: 15px;
+  font-weight: 350;
+}
+.btnn12 {
+  top: 46px;
+  color: white;
+  font-size: smaller;
+  left: 15px;
+  font-weight: 350;
+}
+.btnn01:hover .btnn11 {
+  transform: translateY(-40px);
+}
+.btnn01:hover .btnn12 {
+  transform: translateY(-40px);
+}
+.nine2 {
+  width: 55%;
+  height: 100%;
+}
+.row1 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.row1 p {
+  margin-left: 15px;
+  font-size: 20px;
+  font-family: "MagnetLight";
+  font-weight: 500;
+}
+.row1 h1 {
+  font-size: 20px;
+  margin-left: 207px;
+  font-weight: bolder;
+}
+.row12 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.row12 p {
+  margin-left: 15px;
+  font-size: 20px;
+  font-family: "MagnetLight";
+  font-weight: 500;
+}
+.row12 h1 {
+  font-size: 20px;
+  margin-left: 320px;
+  font-weight: bolder;
+}
+.row13 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.row13 p {
+  margin-left: 15px;
+  font-size: 20px;
+  font-family: "MagnetLight";
+  font-weight: 500;
+}
+.row13 h1 {
+  font-size: 20px;
+  margin-left: 350px;
+  font-weight: bolder;
+}
+.row14 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.row14 p {
+  margin-left: 15px;
+  font-size: 20px;
+  font-family: "MagnetLight";
+  font-weight: 500;
+}
+.row14 h1 {
+  font-size: 20px;
+  margin-left: 343px;
+  font-weight: bolder;
+}
+.row15 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.row15 p {
+  margin-left: 15px;
+  font-size: 20px;
+  font-family: "MagnetLight";
+  font-weight: 500;
+}
+.row15 h1 {
+  font-size: 20px;
+  margin-left: 168px;
+  font-weight: bolder;
+}
+.last {
+  width: 100%;
+  height: 100%;
+  background-color: #dfdac6;
+}
+.l-top {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.l-top h4 {
+  margin-top: -61px;
+  margin-left: -650px;
+  font-size: 30px;
+  font-family: "MagnetLight";
+}
+.btttn01 {
+  position: relative;
+  width: 60px;
+  height: 80px;
+  top: 0px;
+  left: 600px;
+  border-radius: 5px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(0, 0, 0);
+}
+.butttton01 {
+  position: relative;
+  height: 100%;
+  transition: 1s ease;
+}
+.butttton01:hover {
+  cursor: pointer;
+  background-color: rgb(80, 78, 78, 1.2);
+}
+.btttn11,
+.btttn12 {
+  position: absolute;
+  left: 25px;
+  top: 10px;
+  transition: transform 0.5s ease;
+}
+.btttn11 {
+  top: 10px;
+  color: black;
+  font-size: 30px;
+  left: 15px;
+  font-weight: 350;
+}
+.btttn12 {
+  top: 77px;
+  color: white;
+  font-size: 30px;
+  left: 15px;
+  font-weight: 100;
+}
+.btttn01:hover .btttn11 {
+  transform: translateY(-40px);
+}
+.btttn01:hover .btttn12 {
+  transform: translateY(-40px);
+}
+.l-down {
+  width: 100%;
+  height: 69%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.l-down1 {
+  width: 250px;
+  height: 250px;
+  margin-top: 280px;
+  margin-left: -35px;
+}
+.l-down21 {
+  width: 250px;
+  height: 250px;
+  margin-left: 30px;
+  margin-top: 249px;
+  border: 1px solid black;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.l-down22 {
+  width: 250px;
+  height: 250px;
+  margin-left: 30px;
+  margin-top: 250px;
+  border-radius: 20px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.l-down23 {
+  width: 250px;
+  height: 250px;
+  margin-left: 30px;
+  margin-top: 250px;
+  border-radius: 20px;
+  border: 1px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.l-down21 h1,
+.l-down22 h1,
+.l-down23 h1 {
+  font-family: "MagnetLight";
+  font-size: 25px;
+  font-weight: 100;
+}
+.l-down21:hover {
+  cursor: pointer;
+  border-radius: 80px;
+  transition: 0.5s ease;
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/service.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.l-down22:hover {
+  cursor: pointer;
+  border-radius: 80px;
+  transition: 0.5s ease;
+  color: white;
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/processing.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.l-down23:hover {
+  cursor: pointer;
+  border-radius: 80px;
+  transition: 0.5s ease;
+  color: white;
+  background-image: url("https://yucca.co.za/wp-content/uploads/2025/09/Agriculture.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.last-d {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.last-d1 {
+  height: 50px;
+  width: 83%;
+  border: 1px solid black;
+  margin-top: 20px;
+  margin-left: -7px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+}
+.dd1 {
+  border-radius: 50%;
+  border: 1px solid black;
+  margin-left: 15px;
+  background-color: transparent;
+  font-family: "MagnetLight";
+}
+.ddp {
+  font-family: "MagnetLight";
+  font-size: small;
+  margin-left: 10px;
+}
+.fa-facebook,
+.fa-instagram,
+.fa-linkedin {
+  font-size: 20px;
+  margin-left: 25px;
+}
+.ddp1 {
+  font-family: "MagnetLight";
+  font-size: 14px;
+  font-weight: 700;
+  margin-left: 250px;
+}
+.ddp2 {
+  font-family: "MagnetLight";
+  font-size: 14px;
+  font-weight: 700;
+  margin-left: 25px;
+}
+.ddp3 {
+  font-family: "MagnetLight";
+  font-size: 14px;
+  font-weight: 700;
+  margin-left: 25px;
+}
+.w {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-top: 20px;
+  margin-left: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  border: none;
+}
+.fa-whatsapp {
+  font-size: 27px;
+  color: white;
+}
